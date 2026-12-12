@@ -1,0 +1,19 @@
+# Images (trop lourdes, téléchargées et générées par le notebook)
+cell_images/
+cell_images_prepared/
+
+# Environnement virtuel
+venv/
+.venv/
+
+# Modèles en double (le meilleur modèle best_malaria_cnn_cell_images.keras est conservé)
+malaria_cnn_cell_images_final.keras
+exo1.keras
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
